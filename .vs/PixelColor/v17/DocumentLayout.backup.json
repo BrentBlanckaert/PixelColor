@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\brent\\source\\repos\\PixelColor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E71840D0-B3CA-4F6A-97D9-047643D02E3C}|PixelColor\\PixelColor.vcxproj|C:\\Users\\brent\\source\\repos\\PixelColor\\PixelColor\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E71840D0-B3CA-4F6A-97D9-047643D02E3C}|PixelColor\\PixelColor.vcxproj|solutionrelative:PixelColor\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\brent\\source\\repos\\PixelColor\\PixelColor\\main.cpp",
+              "RelativeDocumentMoniker": "PixelColor\\main.cpp",
+              "ToolTip": "C:\\Users\\brent\\source\\repos\\PixelColor\\PixelColor\\main.cpp",
+              "RelativeToolTip": "PixelColor\\main.cpp",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAGsAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-20T16:20:37.392Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
